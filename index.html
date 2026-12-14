@@ -11,6 +11,7 @@ body{background:#fff;color:#111}
 header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 30px;box-shadow:0 2px 10px rgba(0,0,0,0.08);position:sticky;top:0;z-index:10}
 header img{height:55px}
 header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bold;font-size:14px}
+.brand-center{flex:1;text-align:center;font-size:26px;font-weight:900;color:#0A2A6B;letter-spacing:0.5px;white-space:nowrap}
 .btn-red{background:#C2410C;color:#fff !important;padding:10px 18px;border-radius:25px}
 .hero{background:#0A2A6B;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:50px 30px;max-width:1200px;margin:0 auto;flex-wrap:wrap}
 .hero-left{flex:1;min-width:280px}
@@ -43,14 +44,15 @@ header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bol
 .form-box button{width:100%;margin-top:18px;background:#C2410C;color:#fff;padding:13px;border:none;border-radius:8px;font-size:16px;font-weight:bold}
 footer{background:#0A2A6B;color:#fff;text-align:center;padding:25px;line-height:1.8;border-top:3px solid #C2410C}
 footer a{color:#FB923C;font-weight:bold}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.box{width:100%}.hero-left h1{font-size:36px}}
-@media(max-width:500px){.grid{grid-template-columns:1fr}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.box{width:100%}.hero-left h1{font-size:36px}.brand-center{font-size:19px}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.brand-center{display:none}}
 </style>
 </head>
 <body>
 <div class="topbar">Midelt, Maroc<br>Midelt : +212 6 42 97 10 11 | WhatsApp : +33 7 82 27 52 16 | WhatsApp : +212 6 32 00 05 67</div>
 <header>
 <img src="logo.jpg" alt="Zuche Xing Cars">
+<div class="brand-center">Zuche Xing Cars</div>
 <nav><a href="#">Accueil</a><a href="#voitures">Nos voitures</a><a href="#reservation">Réservation</a><a href="#contact">Contact</a><a href="#reservation" class="btn-red">Réserver maintenant</a></nav>
 </header>
 <div style="background:#0A2A6B"><div class="hero">
