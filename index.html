@@ -1,36 +1,87 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ZU CHE XING CARS - Location au Maroc</title>
-<style>body{margin:0;font-family:Arial;background:#f4f6f8}header{background:#0A2342;color:#fff;padding:12px;display:flex;justify-content:space-between;align-items:center}header img{height:45px;background:#fff;border-radius:8px;padding:3px}header a{background:#25D366;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:bold}.hero{text-align:center;padding:25px 15px;background:#fff}.hero h1{color:#0A2342;font-size:23px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #0001;position:relative}.card .img{position:relative}.card img{width:100%;height:140px;object-fit:cover;display:block}.card .badge{position:absolute;bottom:8px;left:8px;background:#0A2342;color:#fff;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:bold}.card .info{padding:12px}.card ul{padding-left:18px;font-size:13px;line-height:1.7}.card button{width:100%;background:#0A2342;color:#fff;padding:10px;border:none;border-radius:8px;font-weight:bold}form{background:#fff;margin:15px;padding:20px;border-radius:12px}form h2{color:#0A2342;text-align:center}input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}.btn{width:100%;background:#0A2342;color:#fff;padding:14px;border:none;border-radius:8px;font-weight:bold;font-size:16px}footer{background:#0A2342;color:#fff;text-align:center;padding:20px;font-size:13px;line-height:1.7}@media(max-width:600px){.grid{grid-template-columns:1fr}}</style></head>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zuche Xing Cars - Location de voitures au Maroc</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;color:#111}
+header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 30px;box-shadow:0 2px 10px rgba(0,0,0,0.08);position:sticky;top:0;z-index:10}
+header img{height:55px;width:auto}
+header nav a{margin-left:20px;text-decoration:none;color:#0A2A6B;font-weight:bold;font-size:15px}
+.hero{background:#0A2A6B;color:#fff;text-align:center;padding:45px 20px}
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{font-size:16px;opacity:.9}
+.hero a{display:inline-block;margin-top:18px;background:#fff;color:#0A2A6B;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+.section{max-width:1200px;margin:0 auto;padding:35px 20px}
+.section h2{text-align:center;color:#0A2A6B;font-size:26px;margin-bottom:5px}
+.section p.sub{text-align:center;color:#666;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid #eee;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.07)}
+.card img{width:100%;height:165px;object-fit:cover}
+.card-body{padding:14px;text-align:center}
+.card-body h3{color:#0A2A6B;font-size:17px;margin-bottom:10px}
+.card-body a{display:block;background:#0A2A6B;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:bold}
+.form-box{max-width:650px;margin:0 auto;background:#F2F5FF;padding:25px;border-radius:14px}
+.form-box label{display:block;margin:12px 0 5px;font-weight:bold;color:#0A2A6B}
+.form-box input,.form-box select,.form-box textarea{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px}
+.form-box button{width:100%;margin-top:18px;background:#0A2A6B;color:#fff;padding:13px;border:none;border-radius:8px;font-size:16px;font-weight:bold}
+footer{background:#0A2A6B;color:#fff;text-align:center;padding:20px;margin-top:20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
 <body>
-<header><img src="logo.png"><a href="https://wa.me/212632000567">WhatsApp</a></header>
-<div class="hero"><h1>NOTRE FLOTTE DE NOS VÉHICULES FIABLES</h1><p>Location partout au Maroc - Livraison Aéroports<br>Maroc - Aéroports</p></div>
-<div class="grid">
-<div class="card"><div class="img"><img src="pickup.jpg"><div class="badge">PICK-UP 4X4</div></div><div class="info"><ul><li>Mitsubishi L200</li><li>Mahindra Pik-up</li><li>Toyota Hilux</li><li>Prado</li><li>Isuzu D-Max</li><li>Dacia Duster</li></ul><button onclick="choisir('Pick-up 4x4')">Réserver</button></div></div>
-<div class="card"><div class="img"><img src="suv.jpg"><div class="badge">SUV ET BERLINES</div></div><div class="info"><ul><li>Kia Sportage</li><li>Renault Austral</li><li>Renault Arkana</li><li>Dacia Logan</li></ul><button onclick="choisir('SUV')">Réserver</button></div></div>
-<div class="card"><div class="img"><img src="citadine.jpg"><div class="badge">CITADINES</div></div><div class="info"><ul><li>Dacia Sandero</li><li>Renault Clio</li><li>Peugeot 208</li><li>Hyundai i20</li><li>Toyota Yaris</li><li>Kia Picanto</li></ul><button onclick="choisir('Citadine')">Réserver</button></div></div>
-<div class="card"><div class="img"><img src="minibus.jpg"><div class="badge">MINIBUS</div></div><div class="info"><ul><li>Mercedes V-Class</li><li>Mercedes Vito Tourer</li><li>Hyundai Staria</li></ul><button onclick="choisir('Minibus')">Réserver</button></div></div>
-<div class="card"><div class="img"><img src="utilitaire.jpg"><div class="badge">UTILITAIRES</div></div><div class="info"><ul><li>Renault Express Van</li><li>Dacia Dokker Van</li><li>Peugeot Partner</li><li>Citroën Berlingo</li></ul><button onclick="choisir('Utilitaire')">Réserver</button></div></div>
+
+<header>
+<img src="logo.jpg" alt="Zuche Xing Cars">
+<nav><a href="#voitures">Voitures</a><a href="#reservation">Réserver</a></nav>
+</header>
+
+<div class="hero">
+<h1>Location de Voitures au Maroc</h1>
+<p>Simple, Rapide et Fiable - Fès, Meknès, Aéroport Fès-Saïss</p>
+<a href="#reservation">Réserver Maintenant</a>
 </div>
 
-<form id="f" action="https://formsubmit.co/zuchexingcars@gmail.com" method="POST" enctype="multipart/form-data">
-<h2>FORMULAIRE DE RÉSERVATION</h2>
-<input type="hidden" name="_subject" value="Nouvelle réservation ZU CHE XING CARS">
+<div class="section" id="voitures">
+<h2>Nos Voitures</h2>
+<p class="sub">Choisissez votre voiture</p>
+<div class="grid">
+
+<div class="card"><img src="pickup.jpg"><div class="card-body"><h3>Pick-up 4x4</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="suv.jpg"><div class="card-body"><h3>SUV</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="citadine.jpg"><div class="card-body"><h3>Citadine</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="minibus.jpg"><div class="card-body"><h3>Transporteur / Minibus</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="utilitaire.jpg"><div class="card-body"><h3>Utilitaire</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="prado.jpg"><div class="card-body"><h3>Prado</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="berline.jpg"><div class="card-body"><h3>Berline</h3><a href="#reservation">Réserver</a></div></div>
+
+</div>
+</div>
+
+<div class="section" id="reservation">
+<h2>Réservation</h2>
+<p class="sub">Remplissez le formulaire, on vous confirme sur WhatsApp</p>
+<div class="form-box">
+<form action="https://formsubmit.co/zuchexingcars@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="Nouvelle Réservation - Zuche Xing Cars">
 <input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://zuchexingcars-coder.github.io/zuchexingcars/merci.html">
-<input name="Nom_complet" placeholder="Nom complet *" required>
-<input name="Telephone" placeholder="Téléphone / WhatsApp *" required>
-<select name="Vehicule" id="veh"><option>Pick-up 4x4</option><option>SUV et Berlines</option><option>Citadines</option><option>Minibus</option><option>Utilitaires</option></select>
-<label>Date de début</label><input name="Date_debut" type="date" required>
-<label>Date de fin</label><input name="Date_fin" type="date" required>
-<select name="Lieu_livraison"><option>Aéroport Fès-Saïss</option><option>Aéroport Casablanca Mohammed V</option><option>Aéroport Rabat-Salé</option><option>Aéroport Marrakech</option><option>Aéroport Agadir</option><option>Autre</option></select>
-<label>Permis / CIN / Passeport (photo) :</label>
-<input type="file" name="Permis_CIN_Passeport" accept="image/*,.pdf" required>
-<p style="font-size:12px;color:#666">Vous recevrez une confirmation par mail + WhatsApp. Vos documents restent confidentiels.</p>
-<button class="btn" type="submit">Envoyer ma réservation par Mail 📧</button>
+<label>Nom Complet</label><input type="text" name="Nom" required>
+<label>Téléphone / WhatsApp</label><input type="tel" name="Telephone" required>
+<label>Voiture</label><select name="Voiture"><option>Pick-up 4x4</option><option>SUV</option><option>Citadine</option><option>Transporteur / Minibus</option><option>Utilitaire</option><option>Prado</option><option>Berline</option></select>
+<label>Date de départ</label><input type="date" name="Date_depart" required>
+<label>Date de retour</label><input type="date" name="Date_retour" required>
+<label>Lieu de prise</label><input type="text" name="Lieu" placeholder="Ex: Aéroport Fès-Saïss">
+<label>CIN</label><input type="file" name="CIN" accept="image/*,.pdf" required>
+<label>Permis de conduire</label><input type="file" name="Permis" accept="image/*,.pdf" required>
+<label>Passeport (si étranger)</label><input type="file" name="Passeport" accept="image/*,.pdf">
+<button type="submit">Envoyer la Réservation</button>
 </form>
-<p style="text-align:center"><a href="https://wa.me/212632000567" style="color:#25D366;font-weight:bold">Ou réserver directement sur WhatsApp</a></p>
-<footer><b>ZU CHE XING CARS</b><br>📞 +212 6 32 00 05 67 - zuchexingcars@gmail.com<br>Maroc - Livraison Aéroports - ICE : 004099428000010</footer>
-<script>function choisir(v){document.getElementById('veh').value=v;document.getElementById('f').scrollIntoView({behavior:'smooth'})}</script>
-</body></html>
+</div>
+</div>
+
+<footer>© Zuche Xing Cars - Fès, Maroc - Tous droits réservés</footer>
+</body>
+</html>
