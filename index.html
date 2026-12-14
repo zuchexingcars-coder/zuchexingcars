@@ -30,25 +30,21 @@ header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bol
 .section h2{text-align:center;color:#0A2A6B;font-size:26px}
 .section h2:after{content:"";display:block;width:60px;height:4px;background:#C2410C;margin:10px auto 0;border-radius:10px}
 .section p.sub{text-align:center;color:#666;margin:8px 0 30px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .card{background:#fff;border:1px solid #eee;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.07);border-top:3px solid #C2410C}
-.card img{width:100%;height:180px;object-fit:cover;display:block}
-.card-body{padding:16px}
-.card-body h3{color:#0A2A6B;font-size:19px;margin-bottom:4px}
-.card-body p{color:#666;font-size:13px;margin-bottom:12px}
-.veh{border-top:1px solid #eee;padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.veh:last-child{border-bottom:1px solid #eee}
-.veh b{font-size:14px}
-.veh span{font-size:12px;color:#666}
-.veh button{background:#0A2A6B;color:#fff;border:none;padding:8px 14px;border-radius:20px;cursor:pointer;font-weight:bold;white-space:nowrap}
-.veh button:hover{background:#C2410C}
+.card img{width:100%;height:165px;object-fit:cover;display:block}
+.card-body{padding:14px;text-align:center}
+.card-body h3{color:#0A2A6B;font-size:17px;margin-bottom:10px}
+.card-body a{display:block;background:#0A2A6B;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:bold}
+.card-body a:hover{background:#C2410C}
 .form-box{max-width:650px;margin:0 auto;background:#F2F5FF;padding:25px;border-radius:14px;border-top:4px solid #C2410C}
 .form-box label{display:block;margin:12px 0 5px;font-weight:bold;color:#0A2A6B}
 .form-box input,.form-box select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px}
 .form-box button{width:100%;margin-top:18px;background:#C2410C;color:#fff;padding:13px;border:none;border-radius:8px;font-size:16px;font-weight:bold}
 footer{background:#0A2A6B;color:#fff;text-align:center;padding:25px;line-height:1.8;border-top:3px solid #C2410C}
 footer a{color:#FB923C;font-weight:bold}
-@media(max-width:900px){.grid{grid-template-columns:1fr}.hero{flex-direction:column}.box{width:100%}.hero-left h1{font-size:36px}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.box{width:100%}.hero-left h1{font-size:36px}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -74,90 +70,20 @@ footer a{color:#FB923C;font-weight:bold}
 <div id="result"></div>
 </div>
 </div></div>
-
 <div class="section" id="voitures">
 <h2>Nos Voitures</h2>
-<p class="sub">Choisissez une catégorie, puis votre voiture</p>
+<p class="sub">Choisissez votre voiture</p>
 <div class="grid">
-
-<div class="card"><img src="citadine.jpg"><div class="card-body"><h3>🚘 Citadines et Compactes</h3><p>Économique - En ville</p>
-<div class="veh"><div><b>Hyundai i10</b></div><button onclick="choisir('Hyundai i10')">Choisir</button></div>
-<div class="veh"><div><b>Kia Picanto</b></div><button onclick="choisir('Kia Picanto')">Choisir</button></div>
-<div class="veh"><div><b>Dacia Sandero / Stepway</b></div><button onclick="choisir('Dacia Sandero Stepway')">Choisir</button></div>
-<div class="veh"><div><b>Renault Clio</b></div><button onclick="choisir('Renault Clio')">Choisir</button></div>
-<div class="veh"><div><b>Peugeot 208</b></div><button onclick="choisir('Peugeot 208')">Choisir</button></div>
-<div class="veh"><div><b>Fiat 500</b></div><button onclick="choisir('Fiat 500')">Choisir</button></div>
-<div class="veh"><div><b>Opel Corsa</b></div><button onclick="choisir('Opel Corsa')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="berline.jpg"><div class="card-body"><h3>✨ Berlines et Routières</h3><p>Confort - Long trajet</p>
-<div class="veh"><div><b>Dacia Logan</b></div><button onclick="choisir('Dacia Logan')">Choisir</button></div>
-<div class="veh"><div><b>Renault Mégane</b></div><button onclick="choisir('Renault Mégane')">Choisir</button></div>
-<div class="veh"><div><b>Citroën C4</b></div><button onclick="choisir('Citroën C4')">Choisir</button></div>
-<div class="veh"><div><b>Hyundai Accent</b></div><button onclick="choisir('Hyundai Accent')">Choisir</button></div>
-<div class="veh"><div><b>Volkswagen Golf</b></div><button onclick="choisir('Volkswagen Golf')">Choisir</button></div>
-<div class="veh"><div><b>Škoda Octavia / Superb</b></div><button onclick="choisir('Skoda Octavia Superb')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="suv.jpg"><div class="card-body"><h3>🚙 SUV et 4x4</h3><p>Famille - Montagne - Piste</p>
-<div class="veh"><div><b>Dacia Duster</b></div><button onclick="choisir('Dacia Duster')">Choisir</button></div>
-<div class="veh"><div><b>Renault Kardian</b></div><button onclick="choisir('Renault Kardian')">Choisir</button></div>
-<div class="veh"><div><b>Citroën C3 Aircross</b></div><button onclick="choisir('Citroen C3 Aircross')">Choisir</button></div>
-<div class="veh"><div><b>Hyundai Tucson</b></div><button onclick="choisir('Hyundai Tucson')">Choisir</button></div>
-<div class="veh"><div><b>Peugeot 3008</b></div><button onclick="choisir('Peugeot 3008')">Choisir</button></div>
-<div class="veh"><div><b>Volkswagen Tiguan</b></div><button onclick="choisir('Volkswagen Tiguan')">Choisir</button></div>
-<div class="veh"><div><b>Hyundai Santa Fe</b></div><button onclick="choisir('Hyundai Santa Fe')">Choisir</button></div>
-<div class="veh"><div><b>Kia Sorento</b></div><button onclick="choisir('Kia Sorento')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="minibus.jpg"><div class="card-body"><h3>🚌 Familiales, Monospaces et Minibus</h3><p>7 à 9 places - Groupe</p>
-<div class="veh"><div><b>Dacia Jogger</b></div><button onclick="choisir('Dacia Jogger')">Choisir</button></div>
-<div class="veh"><div><b>Dacia Lodgy</b></div><button onclick="choisir('Dacia Lodgy')">Choisir</button></div>
-<div class="veh"><div><b>Kia Carens</b></div><button onclick="choisir('Kia Carens')">Choisir</button></div>
-<div class="veh"><div><b>Kia Carnival</b></div><button onclick="choisir('Kia Carnival')">Choisir</button></div>
-<div class="veh"><div><b>Renault Trafic</b></div><button onclick="choisir('Renault Trafic')">Choisir</button></div>
-<div class="veh"><div><b>Mercedes Vito</b></div><button onclick="choisir('Mercedes Vito')">Choisir</button></div>
-<div class="veh"><div><b>Hyundai Staria</b></div><button onclick="choisir('Hyundai Staria')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="prado.jpg"><div class="card-body"><h3>👑 Luxe et Prestige</h3><p>Premium - Mariage - Événement</p>
-<div class="veh"><div><b>Mercedes Classe C / Classe E</b></div><button onclick="choisir('Mercedes Classe C E')">Choisir</button></div>
-<div class="veh"><div><b>BMW Série 3 / Série 5</b></div><button onclick="choisir('BMW Serie 3 5')">Choisir</button></div>
-<div class="veh"><div><b>Audi A4 / A6</b></div><button onclick="choisir('Audi A4 A6')">Choisir</button></div>
-<div class="veh"><div><b>Range Rover Evoque / Sport</b></div><button onclick="choisir('Range Rover Evoque Sport')">Choisir</button></div>
-<div class="veh"><div><b>Porsche Macan</b></div><button onclick="choisir('Porsche Macan')">Choisir</button></div>
-<div class="veh"><div><b>Mercedes Classe G</b></div><button onclick="choisir('Mercedes Classe G')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="choisir.jpg"><div class="card-body"><h3>🌱 Hybrides et Électriques</h3><p>Éco - Faible consommation</p>
-<div class="veh"><div><b>Peugeot 208 Hybride</b></div><button onclick="choisir('Peugeot 208 Hybride')">Choisir</button></div>
-<div class="veh"><div><b>Toyota Corolla Hybride</b></div><button onclick="choisir('Toyota Corolla Hybride')">Choisir</button></div>
-<div class="veh"><div><b>Toyota C-HR Hybride</b></div><button onclick="choisir('Toyota C-HR Hybride')">Choisir</button></div>
-<div class="veh"><div><b>Hyundai Kona Hybride</b></div><button onclick="choisir('Hyundai Kona Hybride')">Choisir</button></div>
-<div class="veh"><div><b>Dacia Spring Électrique</b></div><button onclick="choisir('Dacia Spring Electrique')">Choisir</button></div>
-<div class="veh"><div><b>Renault Megane E-Tech</b></div><button onclick="choisir('Renault Megane E-Tech')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="utilitaire.jpg"><div class="card-body"><h3>📦 Utilitaires et Ludospaces</h3><p>Déménagement - Marchandise</p>
-<div class="veh"><div><b>Dacia Dokker</b></div><button onclick="choisir('Dacia Dokker')">Choisir</button></div>
-<div class="veh"><div><b>Renault Express</b></div><button onclick="choisir('Renault Express')">Choisir</button></div>
-<div class="veh"><div><b>Renault Kangoo</b></div><button onclick="choisir('Renault Kangoo')">Choisir</button></div>
-<div class="veh"><div><b>Peugeot Partner</b></div><button onclick="choisir('Peugeot Partner')">Choisir</button></div>
-<div class="veh"><div><b>Citroën Berlingo</b></div><button onclick="choisir('Citroen Berlingo')">Choisir</button></div>
-<div class="veh"><div><b>Fiat Ducato</b></div><button onclick="choisir('Fiat Ducato')">Choisir</button></div>
-<div class="veh"><div><b>Renault Master</b></div><button onclick="choisir('Renault Master')">Choisir</button></div>
-</div></div>
-
-<div class="card"><img src="pickup.jpg"><div class="card-body"><h3>💪 Pick-up</h3><p>Robuste - Travail - Piste</p>
-<div class="veh"><div><b>Toyota Hilux</b></div><button onclick="choisir('Toyota Hilux')">Choisir</button></div>
-<div class="veh"><div><b>Ford Ranger</b></div><button onclick="choisir('Ford Ranger')">Choisir</button></div>
-<div class="veh"><div><b>Mitsubishi L200</b></div><button onclick="choisir('Mitsubishi L200')">Choisir</button></div>
-<div class="veh"><div><b>Nissan Navara</b></div><button onclick="choisir('Nissan Navara')">Choisir</button></div>
-</div></div>
-
+<div class="card"><img src="pickup.jpg"><div class="card-body"><h3>Pick-up 4x4</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="suv.jpg"><div class="card-body"><h3>SUV</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="citadine.jpg"><div class="card-body"><h3>Citadine</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="minibus.jpg"><div class="card-body"><h3>Transporteur / Minibus</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="utilitaire.jpg"><div class="card-body"><h3>Utilitaire</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="prado.jpg"><div class="card-body"><h3>Prado</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="berline.jpg"><div class="card-body"><h3>Berline</h3><a href="#reservation">Réserver</a></div></div>
+<div class="card"><img src="choisir.jpg"><div class="card-body"><h3>Choisir votre véhicule</h3><a href="#reservation">Réserver</a></div></div>
 </div>
 </div>
-
 <div class="section" id="reservation">
 <h2>Réservation</h2>
 <p class="sub">Remplissez le formulaire, on vous confirme sur WhatsApp</p>
@@ -169,13 +95,13 @@ footer a{color:#FB923C;font-weight:bold}
 <label>Téléphone / WhatsApp</label><input type="tel" name="Telephone" required>
 <label>Voiture choisie</label>
 <select name="Voiture" id="selectVoiture">
-<optgroup label="Citadines et Compactes"><option>Hyundai i10</option><option>Kia Picanto</option><option>Dacia Sandero Stepway</option><option>Renault Clio</option><option>Peugeot 208</option><option>Fiat 500</option><option>Opel Corsa</option></optgroup>
-<optgroup label="Berlines et Routières"><option>Dacia Logan</option><option>Renault Mégane</option><option>Citroën C4</option><option>Hyundai Accent</option><option>Volkswagen Golf</option><option>Skoda Octavia Superb</option></optgroup>
-<optgroup label="SUV et 4x4"><option>Dacia Duster</option><option>Renault Kardian</option><option>Citroen C3 Aircross</option><option>Hyundai Tucson</option><option>Peugeot 3008</option><option>Volkswagen Tiguan</option><option>Hyundai Santa Fe</option><option>Kia Sorento</option></optgroup>
-<optgroup label="Familiales et Minibus"><option>Dacia Jogger</option><option>Dacia Lodgy</option><option>Kia Carens</option><option>Kia Carnival</option><option>Renault Trafic</option><option>Mercedes Vito</option><option>Hyundai Staria</option></optgroup>
-<optgroup label="Luxe et Prestige"><option>Mercedes Classe C E</option><option>BMW Serie 3 5</option><option>Audi A4 A6</option><option>Range Rover Evoque Sport</option><option>Porsche Macan</option><option>Mercedes Classe G</option></optgroup>
-<optgroup label="Hybrides et Électriques"><option>Peugeot 208 Hybride</option><option>Toyota Corolla Hybride</option><option>Toyota C-HR Hybride</option><option>Hyundai Kona Hybride</option><option>Dacia Spring Electrique</option><option>Renault Megane E-Tech</option></optgroup>
-<optgroup label="Utilitaires"><option>Dacia Dokker</option><option>Renault Express</option><option>Renault Kangoo</option><option>Peugeot Partner</option><option>Citroen Berlingo</option><option>Fiat Ducato</option><option>Renault Master</option></optgroup>
+<optgroup label="Citadines et compactes"><option>Hyundai i10</option><option>Kia Picanto</option><option>Dacia Sandero (et Stepway)</option><option>Renault Clio</option><option>Peugeot 208</option><option>Fiat 500</option><option>Opel Corsa</option></optgroup>
+<optgroup label="Berlines et routières"><option>Dacia Logan</option><option>Renault Mégane</option><option>Citroën C4</option><option>Hyundai Accent</option><option>Volkswagen Golf</option><option>Škoda Octavia</option><option>Škoda Superb</option></optgroup>
+<optgroup label="SUV et 4x4"><option>Dacia Duster</option><option>Renault Kardian</option><option>Citroën C3 Aircross</option><option>Hyundai Tucson</option><option>Peugeot 3008</option><option>Volkswagen Tiguan</option><option>Hyundai Santa Fe</option><option>Kia Sorento</option></optgroup>
+<optgroup label="Familiales, monospaces et minibus (7 à 9 places)"><option>Dacia Jogger</option><option>Dacia Lodgy</option><option>Kia Carens</option><option>Kia Carnival</option><option>Renault Trafic</option><option>Mercedes Vito</option><option>Hyundai Staria</option></optgroup>
+<optgroup label="Luxe et prestige"><option>Mercedes Classe C</option><option>Mercedes Classe E</option><option>BMW Série 3</option><option>BMW Série 5</option><option>Audi A4</option><option>Audi A6</option><option>Range Rover Evoque</option><option>Range Rover Sport</option><option>Porsche Macan</option><option>Mercedes Classe G</option></optgroup>
+<optgroup label="Hybrides et électriques"><option>Peugeot 208 Hybride</option><option>Toyota Corolla Hybride</option><option>Toyota C-HR Hybride</option><option>Hyundai Kona Hybride</option><option>Dacia Spring (électrique)</option><option>Renault Megane E-Tech</option></optgroup>
+<optgroup label="Utilitaires et ludospaces"><option>Dacia Dokker</option><option>Renault Express</option><option>Renault Kangoo</option><option>Peugeot Partner</option><option>Citroën Berlingo</option><option>Fiat Ducato</option><option>Renault Master</option></optgroup>
 <optgroup label="Pick-up"><option>Toyota Hilux</option><option>Ford Ranger</option><option>Mitsubishi L200</option><option>Nissan Navara</option></optgroup>
 </select>
 <label>Date de départ</label><input type="date" name="Date_depart" id="f_d1" required>
@@ -190,10 +116,6 @@ footer a{color:#FB923C;font-weight:bold}
 </div>
 <footer id="contact">Zuche Xing Cars - Midelt, Maroc<br>Midelt : +212 6 42 97 10 11<br>WhatsApp : +33 7 82 27 52 16 | +212 6 32 00 05 67<br><a href="https://wa.me/33782275216">💬 Nous contacter sur WhatsApp</a><br>© Zuche Xing Cars - Tous droits réservés</footer>
 <script>
-function choisir(nom){
-document.getElementById('selectVoiture').value=nom;
-document.getElementById('reservation').scrollIntoView({behavior:'smooth'});
-}
 function rechercher(){
 var v=document.getElementById('ville').value;
 var d1=document.getElementById('d1').value;
