@@ -7,7 +7,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#fff;color:#111}
-.topbar{background:#0A2A6B;color:#fff;text-align:center;padding:8px;font-size:13px;line-height:1.5}
+.topbar{background:#0A2A6B;color:#fff;text-align:center;padding:10px;font-size:13px;line-height:1.6}
 header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 30px;box-shadow:0 2px 10px rgba(0,0,0,0.08);position:sticky;top:0;z-index:10}
 header img{height:55px}
 header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bold;font-size:14px}
@@ -23,7 +23,8 @@ header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bol
 .box input,.box select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px}
 .dates{display:flex;gap:12px}
 .dates div{flex:1}
-.box button{width:100%;margin-top:20px;background:#0A2A6B;color:#fff;padding:14px;border:none;border-radius:10px;font-size:16px;font-weight:bold}
+.box button{width:100%;margin-top:20px;background:#0A2A6B;color:#fff;padding:14px;border:none;border-radius:10px;font-size:16px;font-weight:bold;cursor:pointer}
+#result{margin-top:12px;font-size:13px;color:#0A2A6B;font-weight:bold;text-align:center}
 .section{max-width:1200px;margin:0 auto;padding:35px 20px}
 .section h2{text-align:center;color:#0A2A6B;font-size:26px}
 .section p.sub{text-align:center;color:#666;margin:8px 0 30px}
@@ -39,29 +40,33 @@ header nav a{margin-left:18px;text-decoration:none;color:#0A2A6B;font-weight:bol
 .form-box label{display:block;margin:12px 0 5px;font-weight:bold;color:#0A2A6B}
 .form-box input,.form-box select{width:100%;padding:11px;border:1px solid #ccc;border-radius:8px}
 .form-box button{width:100%;margin-top:18px;background:#0A2A6B;color:#fff;padding:13px;border:none;border-radius:8px;font-size:16px;font-weight:bold}
-footer{background:#0A2A6B;color:#fff;text-align:center;padding:20px;line-height:1.6}
+footer{background:#0A2A6B;color:#fff;text-align:center;padding:25px;line-height:1.8}
+footer a{color:#fff;font-weight:bold}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.box{width:100%}.hero-left h1{font-size:36px}}
 @media(max-width:500px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="topbar">Résidence Ichrak, Av. Mohamed VI, El Jadida 24000<br>El Jadida : +212 661 04 20 01 | Casablanca : +212 661 04 20 01 | WhatsApp : +212 6 32 00 05 67</div>
+<div class="topbar">Midelt, Maroc<br>Midelt : +212 6 42 97 10 11 | WhatsApp : +33 7 82 27 52 16 | WhatsApp : +212 6 32 00 05 67</div>
 <header>
 <img src="logo.jpg" alt="Zuche Xing Cars">
-<nav><a href="#">Accueil</a><a href="#voitures">Nos voitures</a><a href="#reservation">Réservation</a><a href="#reservation">Contact</a><a href="#reservation" class="btn-red">Réserver maintenant</a></nav>
+<nav><a href="#">Accueil</a><a href="#voitures">Nos voitures</a><a href="#reservation">Réservation</a><a href="#contact">Contact</a><a href="#reservation" class="btn-red">Réserver maintenant</a></nav>
 </header>
 <div style="background:#0A2A6B"><div class="hero">
 <div class="hero-left">
 <h1>Location de voitures<br>au Maroc</h1>
-<p>Livraison aux aéroports - Prix compétitifs - Réservation rapide et sans frais cachés.</p>
+<p>Livraison dans tout le Maroc - Prix compétitifs - Réservation rapide et sans frais cachés.</p>
 <a href="#reservation">Réserver maintenant →</a>
 </div>
 <div class="box">
 <h3>Trouvez votre voiture</h3>
 <label>LIEU DE PRISE EN CHARGE</label>
-<select><option>El Jadida</option><option>Casablanca</option></select>
-<div class="dates"><div><label>DATE DE DÉBUT</label><input type="date"></div><div><label>DATE FIN</label><input type="date"></div></div>
-<button onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">Rechercher</button>
+<select id="ville">
+<option>Midelt</option><option>Casablanca</option><option>Rabat</option><option>Marrakech</option><option>Fès</option><option>Tanger</option><option>Agadir</option><option>Meknès</option><option>Oujda</option><option>Kénitra</option><option>Tétouan</option><option>El Jadida</option><option>Errachidia</option><option>Ouarzazate</option><option>Essaouira</option><option>Nador</option><option>Safi</option><option>Laâyoune</option><option>Dakhla</option><option>Aéroport Casablanca</option><option>Aéroport Marrakech</option><option>Aéroport Fès-Saïss</option><option>Aéroport Rabat-Salé</option><option>Aéroport Tanger</option><option>Aéroport Agadir</option>
+</select>
+<div class="dates"><div><label>DATE DE DÉBUT</label><input type="date" id="d1"></div><div><label>DATE FIN</label><input type="date" id="d2"></div></div>
+<button onclick="rechercher()">Rechercher</button>
+<div id="result"></div>
 </div>
 </div></div>
 
@@ -90,9 +95,9 @@ footer{background:#0A2A6B;color:#fff;text-align:center;padding:20px;line-height:
 <label>Nom Complet</label><input type="text" name="Nom" required>
 <label>Téléphone / WhatsApp</label><input type="tel" name="Telephone" required>
 <label>Voiture</label><select name="Voiture"><option>Pick-up 4x4</option><option>SUV</option><option>Citadine</option><option>Transporteur / Minibus</option><option>Utilitaire</option><option>Prado</option><option>Berline</option><option>Choisir votre véhicule</option></select>
-<label>Date de départ</label><input type="date" name="Date_depart" required>
-<label>Date de retour</label><input type="date" name="Date_retour" required>
-<label>Lieu de prise</label><input type="text" name="Lieu" placeholder="Ex: El Jadida / Casablanca">
+<label>Date de départ</label><input type="date" name="Date_depart" id="f_d1" required>
+<label>Date de retour</label><input type="date" name="Date_retour" id="f_d2" required>
+<label>Lieu de prise</label><input type="text" name="Lieu" id="f_lieu" placeholder="Ex: Midelt / Casablanca">
 <label>CIN</label><input type="file" name="CIN" accept="image/*,.pdf" required>
 <label>Permis de conduire</label><input type="file" name="Permis" accept="image/*,.pdf" required>
 <label>Passeport (si étranger)</label><input type="file" name="Passeport" accept="image/*,.pdf">
@@ -100,6 +105,19 @@ footer{background:#0A2A6B;color:#fff;text-align:center;padding:20px;line-height:
 </form>
 </div>
 </div>
-<footer>Résidence Ichrak, Av. Mohamed VI, El Jadida 24000<br>El Jadida : +212 661 04 20 01 | Casablanca : +212 661 04 20 01<br>WhatsApp : +212 6 32 00 05 67<br>© Zuche Xing Cars - Tous droits réservés</footer>
+<footer id="contact">Zuche Xing Cars - Midelt, Maroc<br>Midelt : +212 6 42 97 10 11<br>WhatsApp : +33 7 82 27 52 16 | +212 6 32 00 05 67<br><a href="https://wa.me/33782275216">💬 Nous contacter sur WhatsApp</a><br>© Zuche Xing Cars - Tous droits réservés</footer>
+<script>
+function rechercher(){
+var v=document.getElementById('ville').value;
+var d1=document.getElementById('d1').value;
+var d2=document.getElementById('d2').value;
+if(!d1||!d2){document.getElementById('result').innerText='⚠️ Choisissez les 2 dates SVP';return;}
+document.getElementById('f_lieu').value=v;
+document.getElementById('f_d1').value=d1;
+document.getElementById('f_d2').value=d2;
+document.getElementById('result').innerText='✅ Disponible à '+v+' du '+d1+' au '+d2+' - Formulaire rempli en bas 👇';
+document.getElementById('reservation').scrollIntoView({behavior:'smooth'});
+}
+</script>
 </body>
 </html>
